@@ -5,7 +5,7 @@
   "packageManager": "pnpm@12.10.1+sha512-ukCjfrGjcNYP6oxM8dNkwTvMzvUY6YrSvO6VT1OdONo3RY5YJho/pV4GUjRQ6g//+fSXsTW+QfLBXBZCusrObA==",
   "displayName": "Developer Sandbox",
   "description": "Sign up and provisioning for Developer Sandbox",
-  "version": "0.2.0-next",
+  "version": "0.3.0-next",
   "icon": "icon.png",
   "publisher": "redhat",
   "license": "Apache-2.0",
